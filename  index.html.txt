@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Social Media in Healthcare</title>
+</head>
+<body>
+
+<h1>Social Media in the Connected Age</h1>
+
+<h2>Introduction</h2>
+<p>In today’s connected world, social media...</p>
+
+<h2>Impact on Healthcare Education</h2>
+<p>Social media has significantly influenced...</p>
+
+<h2>Conclusion</h2>
+<p>Social media has become a powerful tool...</p>
+
+</body>
+</html>
